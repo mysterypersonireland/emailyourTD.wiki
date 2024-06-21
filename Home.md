@@ -12,6 +12,7 @@ There are many issues of national importance where each citizen would like to no
    *  Excess Deaths in Ireland above 20% post "pandemic"
    * The WHO Pandemic Treaty
    * The Hate Speech Bill 
+   * Sign the Kilarney Declaration https://1215tribes.com/ 
 
 
 We are suggesting you email your TD with a template similar to this 
