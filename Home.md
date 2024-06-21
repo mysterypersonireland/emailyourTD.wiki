@@ -40,5 +40,17 @@ Thank you 
 
 https://irelandexcessdeaths.com/sources 
 
+* Edward Dowd: UK HAS a PROBLEM: Excess Deaths Are up a Staggering 22% Among 1 to 14-Year-Olds
+
+2020: 9 percent fewer deaths than expected
+
+2021: 7 percent fewer deaths than expected
+
+2022: 16 percent MORE deaths than expected
+
+2023: 22 percent MORE deaths than expected
+
+https://lionessofjudah.substack.com/p/edward-dowd-uk-has-a-problem-excess
+
 ![image](https://github.com/mysterypersonireland/emailyourTD/assets/145903974/6a918036-3114-4ecf-8077-b360076e70d4)
 
