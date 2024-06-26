@@ -18,8 +18,7 @@ I urge you to consider the Crotty ruling of 1987 and the concise summary by Just
 In conclusion, I implore you to prioritize transparency, democratic principles, and the protection of free speech. Let us engage in a meaningful dialogue that respects our legal heritage and ensures a fair and just society.
 Thank you for your attention to this critical matter. I look forward to hearing your position on the proposed Hate Speech Bill.
 Sincerely,
-[Your Name]">Click here to send an email</a>
-
+[Your Name]">Click here to oppose the hate speech bill and send an email to your TDs</a>
 
 
 ## Oppose the EU Migration Pact
